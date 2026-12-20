@@ -3,7 +3,7 @@
 
 package:
   name: r-condformat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ced64ab017f3846b9655b46dfd2951aa52dbe2a2b96f544d811e6e181962de46
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
